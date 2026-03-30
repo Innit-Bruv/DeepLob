@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Data files (large, not for version control)
+data/
+data.zip
+
+# Model checkpoints (large binaries)
+*.pth
+*.pt
+
+# Training logs
+training_log.csv
+training_log.json
+
+# Original implementation (embedded repo)
+Original_Implementation/
+
+# IDE
+.vscode/
+.idea/
